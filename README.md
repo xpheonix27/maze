@@ -52,18 +52,3 @@ sudo mv maze /usr/local/bin/
 
 * Navigate from the starting point to the exit across increasingly larger procedurally generated grids.
 * Keep an eye on your move counter and avoid hitting walls or traps that cost strikes—**3 strikes** sends you back to Level 1.
-
-## Project Structure
-
-```text
-maze/
-├── maze.c        # Core game loop, memory management, and DFS maze generator
-└── README.md     # Project documentation
-```
-
-## Roadmap
-
-* Add a `Makefile` for streamlined building and system-wide installation
-* High-score and lowest-move tracking across sessions
-* Optional 2D graphical mode using Raylib
-*

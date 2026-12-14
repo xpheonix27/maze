@@ -29,7 +29,7 @@ This project began as a personal programming challenge to learn the C language a
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/xpheonix27/maze
    cd maze
    ```
 
